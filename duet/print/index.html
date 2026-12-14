@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="he"><head><meta charset="utf-8">
+<meta content="width=device-width,initial-scale=1" name="viewport">
+<meta name="description" content="דף עזר להדפסה של סדרת Claude Duet לעורכי דין: עשר החלטות, שבעה כללים, תבנית בקשה ותוכנית לשבוע הראשון">
+<title>דף העזר של סדרת Claude Duet | Legal Mind</title>
+<link href="../../claude-code/assets/site.css?v=20261005m" rel="stylesheet">
+<style>
+  body{max-width:52rem;margin:0 auto;padding:18px 22px}
+  h1{color:var(--navy);font-size:1.6rem;margin:.4rem 0 .2rem}
+  .lead{font-size:1.06rem;line-height:1.8;margin:.6rem 0 1.2rem}
+  .bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:14px 0 6px}
+  .bar a,.bar button{font:inherit;font-weight:800;border-radius:999px;padding:9px 20px;
+    cursor:pointer;text-decoration:none;border:2px solid var(--teal)}
+  .bar button{background:var(--teal);color:#fff}
+  .bar a{background:#fff;color:var(--teal)}
+  .guide-section{margin:18px 0 0!important}
+  .guide-section h2{margin-top:0}
+  .checks{list-style:none;padding:0;margin:.6rem 0}
+  .checks li{position:relative;padding-inline-start:38px;margin:0 0 .7rem;line-height:1.7}
+  .checks li:before{content:"";position:absolute;inset-inline-start:0;top:.25em;
+    width:20px;height:20px;border:2px solid var(--teal);border-radius:5px;background:#fff}
+  .tbl-wrap{overflow-x:auto;margin:16px 0}
+  .tbl{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line)}
+  .tbl th{background:#dff0e8;color:var(--navy);text-align:center;font-weight:900;
+    font-size:1.04rem;padding:11px 12px;border:1px solid #b9d9cc}
+  .tbl td{text-align:right;padding:10px 12px;border:1px solid var(--line);
+    vertical-align:top;line-height:1.65}
+  .tbl td:first-child{font-weight:800;color:var(--navy)}
+  .src{font-size:.92rem;opacity:.75}
+  .copy-block{margin:12px 0}
+  @media print{
+    .bar,.copy-button,.copy-status{display:none!important}
+    body{font-size:11pt;padding:0}
+    .guide-section{box-shadow:none!important;break-inside:avoid}
+    .tbl th{background:#eef6f2!important}
+  }
+  @page{margin:12mm}
+</style>
+<link rel="stylesheet" href="../assets/duet-brand.css">
+</head><body>
+<img alt="Legal Mind" decoding="async" src="../assets/legal-mind-logo.png" style="width:250px;max-width:80%;display:block;margin:10px auto 4px">
+<h1>דף העזר של סדרת <bdi dir="ltr">Claude Duet</bdi>, לשמירה ליד המחשב</h1>
+<p class="lead">שלושת המדריכים מלמדים. הדף הזה מזכיר. כאן מרוכז כל מה שמציצים בו באמצע יום עבודה: מה מחליטים לפני שמפעילים, אילו כללים מוסיפים, איך מנסחים בקשה, ומה <bdi dir="ltr">Duet</bdi> עושה לבד ומה עוצר לאישור. ליד כל נושא כתוב איפה נמצא ההסבר המלא.</p>
+<div class="bar"><button type="button" onclick="window.print()">הדפסה או שמירה כ-PDF</button><a href="../index.html">חזרה למרכז המדריכים</a></div>
+
+<section class="guide-section"><h2>עשר החלטות לפני שמפעילים</h2>
+<p class="src">מתוך מדריך 1, פרק 08. מסמנים כל החלטה כשהיא התקבלה.</p>
+<ul class="checks">
+<li><strong>האם מפעילים <bdi dir="ltr">Duet</bdi> במשרד, ומתי.</strong> ההחלטה לפני 17.12.2026, ולא בברירת מחדל.</li>
+<li><strong>מי במשרד משתמש בו בהתחלה.</strong> אנחנו ממליצים להתחיל בעורך דין אחד או שניים.</li>
+<li><strong>אילו חיבורים מחברים:</strong> מייל, יומן, תיקיות. ומה נשאר בחוץ.</li>
+<li><strong>באילו תיקים משתמשים בו,</strong> ובאילו לא.</li>
+<li><strong>האם ואיך מודיעים ללקוחות,</strong> למשל בהסכם שכר הטרחה.</li>
+<li><strong>מה עושים עם מידע רגיש במיוחד,</strong> כמו מסמכים רפואיים.</li>
+<li><strong>ערכת הכללים הקבועים של המשרד,</strong> שכל עובד מוסיף לפני שמתחיל. שבעת הכללים בהמשך הדף.</li>
+<li><strong>לא להדליק את <bdi dir="ltr">"Always allow"</bdi> לחיבורים,</strong> כדי שכרטיס האישור יישאר.</li>
+<li><strong>לכבות את הדירוג (<bdi dir="ltr">Rate chats</bdi>),</strong> אם הוא עוד דולק.</li>
+<li><strong>מי בודק כל תוצר</strong> לפני שהוא יוצא מהמשרד, ואיך מתעדים.</li>
+</ul></section>
+
+<section class="guide-section"><h2>מה הוא עושה לבד, ומה עוצר לאישור</h2>
+<p class="src">מתוך מדריך 1, פרק 03. כשהגדרות הארגון נשארות כמו שהן מגיעות.</p>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th>עשוי לעשות בלי לשאול</th><th>עוצר ומחכה ללחיצה שלכם</th></tr></thead><tbody>
+<tr><td>לקרוא, לחפש ולסכם בכל מה שחיברתם</td><td>שליחת מייל, לכל גורם</td></tr>
+<tr><td>לשמור טיוטה של מייל, בלי לשלוח</td><td>רוב השינויים דרך חיבור, בכרטיס <bdi dir="ltr">Allow once</bdi></td></tr>
+<tr><td>להוסיף ביומן אירוע בלי מוזמנים</td><td>שמירת כלל קבוע, בכרטיס <bdi dir="ltr">Add rule</bdi></td></tr>
+<tr><td>לשנות תווית על מייל</td><td>תשלום. פעולות כספיות הוא לא מבצע בכלל</td></tr>
+<tr><td>להריץ שגרה שהגדרתם, לפי לוח הזמנים שלה</td><td>כל דבר שכתבתם עליו כלל "לשאול קודם"</td></tr>
+</tbody></table></div></section>
+
+<section class="guide-section"><h2>שבעה כללים קבועים, להעתקה</h2>
+<p class="src">מתוך מדריך 2, פרק 05. מדביקים כל כלל בהודעה נפרדת ב-<bdi dir="ltr">Everything</bdi>, לוחצים <bdi dir="ltr">Add rule</bdi>, ובודקים שהופיע <bdi dir="ltr">Added 1 rule</bdi>.</p>
+<div class="copy-block"><div class="copy-heading"><strong>כלל 1: אישור לפני כל שליחה</strong><button class="copy-button" data-copy-target="r1" type="button">העתקת ההוראה</button></div><div class="copy-body" id="r1">תוסיף כלל ל-Rules: שום דבר לא יוצא ללקוח, לצד השני או לבית המשפט בלי אישור שלי.</div><span class="copy-status" aria-live="polite"></span></div>
+<div class="copy-block"><div class="copy-heading"><strong>כלל 2: פנייה לצד השני</strong><button class="copy-button" data-copy-target="r2" type="button">העתקת ההוראה</button></div><div class="copy-body" id="r2">תוסיף כלל ל-Rules: לעולם אל תפנה ישירות לצד שכנגד או לעדים שלו. אם הצד השני מיוצג, כל פנייה אליו רק דרך עורך הדין שלו, ורק אחרי אישור שלי.</div><span class="copy-status" aria-live="polite"></span></div>
+<div class="copy-block"><div class="copy-heading"><strong>כלל 3: שבת וחג</strong><button class="copy-button" data-copy-target="r3" type="button">העתקת ההוראה</button></div><div class="copy-body" id="r3">תוסיף כלל ל-Rules: לא לשלוח מיילים ולא לקבוע פגישות בשבת ובחגי ישראל.</div><span class="copy-status" aria-live="polite"></span></div>
+<div class="copy-block"><div class="copy-heading"><strong>כלל 4: מידע רפואי</strong><button class="copy-button" data-copy-target="r4" type="button">העתקת ההוראה</button></div><div class="copy-body" id="r4">תוסיף כלל ל-Rules: לא לפתוח, לסכם או להעביר מסמכים רפואיים, אלא אם ביקשתי במפורש באותה שיחה.</div><span class="copy-status" aria-live="polite"></span></div>
+<div class="copy-block"><div class="copy-heading"><strong>כלל 5: מועדים</strong><button class="copy-button" data-copy-target="r5" type="button">העתקת ההוראה</button></div><div class="copy-body" id="r5">תוסיף כלל ל-Rules: כל מועד שאתה מוצא בהחלטה או במסמך מסומן "טיוטה - לבדיקת עורך דין", עד שאני מאשר אותו.</div><span class="copy-status" aria-live="polite"></span></div>
+<div class="copy-block"><div class="copy-heading"><strong>כלל 6: מקור לכל נתון</strong><button class="copy-button" data-copy-target="r6" type="button">העתקת ההוראה</button></div><div class="copy-body" id="r6">תוסיף כלל ל-Rules: ליד כל מספר, תאריך או ציטוט, ציין מאיזה מייל או קובץ הוא הגיע.</div><span class="copy-status" aria-live="polite"></span></div>
+<div class="copy-block"><div class="copy-heading"><strong>כלל 7: לא בטוח? לא לנחש</strong><button class="copy-button" data-copy-target="r7" type="button">העתקת ההוראה</button></div><div class="copy-body" id="r7">תוסיף כלל ל-Rules: כשאתה לא בטוח בעובדה, במועד או בהפניה לחוק או לפסיקה, כתוב לידם "לאימות" ואל תנחש.</div><span class="copy-status" aria-live="polite"></span></div>
+<p><strong>שימו לב לניסוח:</strong> "תוסיף כלל ל-<bdi dir="ltr">Rules</bdi>", ולא "תזכור". מה שנכתב כ"תזכור" נשמר בזיכרון, ולא ככלל.</p>
+</section>
+
+<section class="guide-section"><h2>בקשה טובה: ארבעה רכיבים</h2>
+<p class="src">מתוך מדריך 2, פרק 08.</p>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th>רכיב</th><th>מה כותבים</th></tr></thead><tbody>
+<tr><td>תיק</td><td>על איזה תיק מדובר</td></tr>
+<tr><td>מקור</td><td>מאיפה לקחת את המידע: איזה מייל, איזה קובץ</td></tr>
+<tr><td>תוצר</td><td>מה רוצים לקבל, ובאיזו צורה: טבלת <bdi dir="ltr">Excel</bdi>, מסמך <bdi dir="ltr">Word</bdi>, רשימה</td></tr>
+<tr><td>עצירה</td><td>איפה הוא עוצר ומחכה לכם: "אל תשלח שום דבר, ותעצור כשהטבלה מוכנה"</td></tr>
+</tbody></table></div>
+<div class="copy-block"><div class="copy-heading"><strong>תבנית, להעתקה ולהשלמה</strong><button class="copy-button" data-copy-target="t1" type="button">העתקת ההוראה</button></div><div class="copy-body" id="t1">בתיק [שם התיק], עבור על [איזה מייל או קובץ], והכן [סוג הקובץ ומה יהיה בו], עם מקור לכל נתון. אל תשלח שום דבר, ותעצור כשהקובץ מוכן.</div><span class="copy-status" aria-live="polite"></span></div>
+<p>והתוצאה לא טובה? לא מתחילים מחדש. כותבים באותה שיחה מה לא נכון, והוא מתקן את אותו קובץ.</p>
+</section>
+
+<section class="guide-section"><h2>מה בודקים בכל תוצר, לפני שהוא יוצא</h2>
+<p class="src">מתוך מדריך 3. כל תוצר של <bdi dir="ltr">Duet</bdi> הוא טיוטה, עד שעורך דין בדק אותו.</p>
+<ul class="checks">
+<li><strong>המספרים והתאריכים, מול המקור.</strong> דוגמים שתיים או שלוש שורות מול המסמך עצמו.</li>
+<li><strong>כל סימון "[לאימות]" ו"[הסקה שלי]".</strong> אלה בדיוק המקומות שבהם הוא לא היה בטוח.</li>
+<li><strong>כל סוגריים מרובעים במכתב,</strong> כמו [להשלמה]. הוא לא ממציא פרטים, הוא מסמן מה חסר.</li>
+<li><strong>כל קביעה משפטית שנכנסה לתשובה.</strong> למשל "יש כאן ניגוד עניינים". ההחלטה שלכם, לא שלו.</li>
+<li><strong>מועדים נרשמים ביומן המשרד על ידי אדם.</strong> <bdi dir="ltr">Duet</bdi> לא מחליף את יומן המועדים.</li>
+</ul></section>
+
+<section class="guide-section"><h2>השבוע הראשון</h2>
+<p class="src">מתוך מדריך 3, פרק 12. יום אחד, יכולת אחת.</p>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th>יום</th><th>מה עושים</th><th>איפה ההדגמה</th></tr></thead><tbody>
+<tr><td>ראשון</td><td>מבקשים סיכום בוקר לשבוע</td><td>מדריך 3, פרק 01</td></tr>
+<tr><td>שני</td><td>לוח מסמכים לתיק אחד שמחכה למסמכים</td><td>מדריך 3, פרקים 03 ו-07</td></tr>
+<tr><td>שלישי</td><td>השוואה אחת ל-<bdi dir="ltr">Excel</bdi>: תלושים, תשלומים או חתימות</td><td>מדריך 3, פרקים 02, 09 ו-10</td></tr>
+<tr><td>רביעי</td><td>דף הכנה לדיון או לפגישה</td><td>מדריך 3, פרק 04</td></tr>
+<tr><td>חמישי</td><td>שואלים "מה רץ אצלי?", ומחליטים מה הופך לשגרה</td><td>מדריך 3, פרק 11</td></tr>
+</tbody></table></div></section>
+
+<section class="guide-section"><h2>כשמשהו לא עובד</h2>
+<p class="src">מתוך מדריך 2, פרק 09.</p>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th>מה קורה</th><th>מה עושים</th></tr></thead><tbody>
+<tr><td>אין לי <bdi dir="ltr">Duet</bdi> בכלל</td><td>פונים לבעל המנוי של המשרד</td></tr>
+<tr><td>סיכום הבוקר לא הגיע</td><td>בודקים את <bdi dir="ltr">Notifications</bdi> (שעות שקט, אזור זמן), ואחר כך את <bdi dir="ltr">Usage</bdi></td></tr>
+<tr><td>הוא לא רואה מייל שהגיע</td><td>כותבים לו "תבדוק עכשיו את המייל"</td></tr>
+<tr><td>הוא קורא, אבל לא שומר טיוטה</td><td>החיבור לקריאה בלבד. ממשיכים כך, או פונים לאיש המחשבים</td></tr>
+<tr><td>הוא נעצר באתר</td><td>עושים את הפעולה באתר בעצמכם</td></tr>
+<tr><td>הוא שמר משהו בזיכרון במקום ככלל</td><td>כותבים "תוסיף כלל ל-<bdi dir="ltr">Rules</bdi>" ומחכים לכרטיס</td></tr>
+<tr><td>ההודעות שלו לא קופצות על המסך</td><td>מאשרים התראות בדפדפן או בטלפון (מדריך 2, פרק 06)</td></tr>
+<tr><td>כלל ששמרתם יצא לא מדויק</td><td>כותבים לו בשיחה מה לשנות, או מוחקים בעמוד <bdi dir="ltr">Rules</bdi> בכפתור <bdi dir="ltr">Remove</bdi></td></tr>
+</tbody></table></div></section>
+
+<p class="src" style="text-align:center;margin:22px 0 8px">Legal Mind · סדרת המדריכים על <bdi dir="ltr">Claude Duet</bdi> לעורכי דין · כל תוצר עובר בדיקה קפדנית של עורך דין לפני שהוא יוצא מהמשרד.</p>
+
+<script>
+document.querySelectorAll('.copy-button').forEach(function(b){b.addEventListener('click',function(){
+  var t=document.getElementById(b.getAttribute('data-copy-target')).innerText;
+  var st=b.closest('.copy-block').querySelector('.copy-status');
+  var o=b.textContent;navigator.clipboard.writeText(t.trim()).then(function(){b.textContent='הועתק';st.textContent='הטקסט הועתק.';setTimeout(function(){b.textContent=o;st.textContent=''},2500)},function(){st.textContent='ההעתקה נחסמה בדפדפן. סמנו את הטקסט והעתיקו ידנית.'});
+});});
+</script>
+</body></html>
