@@ -1,6 +1,6 @@
 /* Legal Mind palette 2026: #14243A #1B2B4B #0F8F86 #1FA89E #3FE0CC #F5F8F8.
    The guide card stays white and floats on a soft light green. */
-:root{--navy:#14243A;--ink:#1B2B4B;--teal:#0F8F86;--cyan:#3FE0CC;--bg:#EEF6F3;--soft:#E4F2EE;--line:#D5E3DF}
+:root{--navy:#14243A;--ink:#1B2B4B;--teal:#0B7A72;--cyan:#3FE0CC;--bg:#EEF6F3;--soft:#E4F2EE;--line:#D5E3DF}
 body{background:var(--bg)}
 .skills-logo{width:300px!important;max-width:84%;height:auto}
 @media(max-width:610px){.skills-logo{width:250px!important}}
