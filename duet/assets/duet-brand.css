@@ -50,3 +50,4 @@ details.more[data-full]>summary:hover{filter:brightness(.93)}
 details.more>summary:focus-visible{outline:3px solid var(--navy);outline-offset:-5px}
 .fold-close{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--soft);color:var(--navy);font-weight:800;text-decoration:none!important}
 @media(max-width:610px){details.more>summary:after{float:none;display:block;margin-top:4px}}
+details.more[data-full]:not([open])>summary:after{content:none}

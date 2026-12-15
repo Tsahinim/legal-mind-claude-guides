@@ -164,7 +164,7 @@
     body{font-size:11pt}
   }
 </style>
-<style>.guide-section table{width:100%;border-collapse:collapse;margin:1.2rem 0;border:1px solid #cfe3db;border-radius:12px;overflow:hidden;box-shadow:0 4px 14px rgba(13,39,64,.05)}.guide-section thead th{background:#dff0e8;color:var(--navy);font-size:1.06rem;font-weight:900;text-align:center;padding:12px 14px;border-bottom:2px solid #b9d9cc}.guide-section tbody td{background:#fff;text-align:right;padding:11px 14px;border-bottom:1px solid #e6efec;vertical-align:top;line-height:1.65}.guide-section tbody tr:last-child td{border-bottom:0}.guide-section tbody td:first-child{font-weight:800;color:var(--navy)}@media print{.guide-section table{box-shadow:none}.guide-section thead th{background:#eef6f2!important}}</style><link rel="stylesheet" href="../assets/duet-brand.css?v=20261215u">
+<style>.guide-section table{width:100%;border-collapse:collapse;margin:1.2rem 0;border:1px solid #cfe3db;border-radius:12px;overflow:hidden;box-shadow:0 4px 14px rgba(13,39,64,.05)}.guide-section thead th{background:#dff0e8;color:var(--navy);font-size:1.06rem;font-weight:900;text-align:center;padding:12px 14px;border-bottom:2px solid #b9d9cc}.guide-section tbody td{background:#fff;text-align:right;padding:11px 14px;border-bottom:1px solid #e6efec;vertical-align:top;line-height:1.65}.guide-section tbody tr:last-child td{border-bottom:0}.guide-section tbody td:first-child{font-weight:800;color:var(--navy)}@media print{.guide-section table{box-shadow:none}.guide-section thead th{background:#eef6f2!important}}</style><link rel="stylesheet" href="../assets/duet-brand.css?v=20261215v">
 </head>
 <body>
 
@@ -782,9 +782,9 @@
   });
 })();
 </script>
-<script>(function(){function o(){var e=location.hash&&document.getElementById(location.hash.slice(1));if(e&&e.tagName==='DETAILS'){e.open=true;e.scrollIntoView()}}
+<script>(function(){function o(){var e=location.hash&&document.getElementById(location.hash.slice(1));if(!e)return;if(e.tagName==='DETAILS'){e.open=true;e.scrollIntoView()}else{var d=e.querySelector('details[data-full]');if(d){d.open=true;e.scrollIntoView()}}}
 addEventListener('hashchange',o);o();addEventListener('click',function(v){var a=v.target.closest&&v.target.closest('a[href^="#"]');if(a&&a.hash===location.hash)o()});
-addEventListener('click',function(v){var c=v.target.closest&&v.target.closest('a.fold-close');if(c){c.closest('details').open=false}});
+document.addEventListener('click',function(v){var c=v.target.closest&&v.target.closest('a.fold-close');if(c){v.preventDefault();v.stopImmediatePropagation();c.closest('details').open=false;c.closest('section').scrollIntoView();history.replaceState(null,'',location.pathname)}});
 addEventListener('beforeprint',function(){document.querySelectorAll('details.more').forEach(function(d){d.open=true})})})()</script>
 </body>
 </html>
