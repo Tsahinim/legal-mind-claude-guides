@@ -20,3 +20,12 @@ a{color:var(--teal)}
 }
 
 .guide-section p.section-subtitle,p.section-subtitle{font-size:1.2rem;line-height:1.6;font-weight:700;color:var(--navy,#1B2B4B)!important;font-size:1.2rem!important;margin:-.4rem 0 1.2rem}
+
+/* reading time under each chapter title, and parts that open on demand */
+.guide-section p.ch-time{display:inline-block;margin:-.4rem 0 1.1rem;padding:2px 12px;border-radius:999px;background:var(--soft);color:var(--teal);font-size:.95rem;font-weight:700}
+details.more{margin:1.2rem 0;border:1px solid var(--line);border-radius:14px;background:#fff;overflow:clip}
+details.more>summary{cursor:pointer;padding:15px 18px;min-height:44px;background:var(--soft);color:var(--navy);font-size:1.15rem;font-weight:800}
+details.more>summary:after{content:"לחצו לפתיחה";float:left;font-size:.9rem;font-weight:700;color:var(--teal)}
+details.more[open]>summary:after{content:"לסגירה"}
+details.more>:not(summary){margin-inline:18px}
+details.more>figure.shot{margin-inline:auto!important;padding-inline:14px}
