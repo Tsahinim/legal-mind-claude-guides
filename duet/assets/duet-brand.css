@@ -41,3 +41,12 @@ html{scroll-padding-top:76px}
 @media(min-width:900px){.desktop-toc{top:80px!important}}
 @media print{nav.backbar{display:none!important}}
 nav.backbar.end{position:static!important;justify-content:center;border:0;background:none;padding:24px 14px}
+
+/* guide 3: the full demo opens from one big button under the short version */
+details.more[data-full]{border:2px solid var(--teal)}
+details.more[data-full]>summary{background:var(--teal);color:#fff;padding:18px}
+details.more[data-full]>summary:after{color:#fff}
+details.more[data-full]>summary:hover{filter:brightness(.93)}
+details.more>summary:focus-visible{outline:3px solid var(--navy);outline-offset:-5px}
+.fold-close{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--soft);color:var(--navy);font-weight:800;text-decoration:none!important}
+@media(max-width:610px){details.more>summary:after{float:none;display:block;margin-top:4px}}
