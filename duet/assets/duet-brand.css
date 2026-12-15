@@ -29,3 +29,15 @@ details.more>summary:after{content:"לחצו לפתיחה";float:left;font-size:
 details.more[open]>summary:after{content:"לסגירה"}
 details.more>:not(summary){margin-inline:18px}
 details.more>figure.shot{margin-inline:auto!important;padding-inline:14px}
+
+/* back buttons: always in reach, at the top of every Duet page */
+nav.backbar{position:sticky!important;top:0!important;z-index:40!important;display:flex;flex-wrap:wrap;gap:8px;align-items:center;height:auto;padding:8px 14px;background:#fff;border-bottom:1px solid var(--line)}
+nav.backbar a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--teal);color:#fff;font-size:15px;font-weight:800;text-decoration:none}
+nav.backbar a+a{background:var(--soft);color:var(--navy)}
+nav.backbar a:before{content:"→"!important;margin-left:8px}
+nav.backbar a+a:before{content:none!important}
+nav.backbar a:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+html{scroll-padding-top:76px}
+@media(min-width:900px){.desktop-toc{top:80px!important}}
+@media print{nav.backbar{display:none!important}}
+nav.backbar.end{position:static!important;justify-content:center;border:0;background:none;padding:24px 14px}
